@@ -3,20 +3,20 @@ Answer the following questions in your own words.
 
 ### 1. Why does this project need to exist? 
 
-Lorem ipsum dolor sit amet, consectetur adipisicing elit. Quisquam placeat nemo qui labore pariatur, doloribus numquam aliquam neque, optio voluptates commodi. 
+A standard DVR remote has over 20 functions and needs a manual to navigate, and is near impossible to use in a limited amount of time. Redesigning something to fit the need of a DVR client would be good practice to get the same 20 functions into hopefully 5 or less.
 
 ### 2. What aspects of this project are **_good_** user experiences? 
 
-Lorem ipsum dolor sit amet, consectetur adipisicing elit. Quisquam placeat nemo qui labore pariatur, doloribus numquam aliquam neque, optio voluptates commodi. 
+After a certain amount of use, easy to use with muscle memory.
 
 ### 3. What aspects of this project are **_bad_** user experiences? 
 
-Lorem ipsum dolor sit amet, consectetur adipisicing elit. Quisquam placeat nemo qui labore pariatur, doloribus numquam aliquam neque, optio voluptates commodi. 
+One button can do three things in different settings that are poorly designed.
+Easy to lose.
 
 ### 4. Describe the user(s) of, and also how they are **_using_** -- this project?
 
-Lorem ipsum dolor sit amet, consectetur adipisicing elit. Quisquam placeat nemo qui labore pariatur, doloribus numquam aliquam neque, optio voluptates commodi. 
+Families, trying to record and navigate already well liked shows.
 
 ### 5. What solutions may exist to improve the overall User Experience (UX)? Reference
 
-Lorem ipsum dolor sit amet, consectetur adipisicing elit. Quisquam placeat nemo qui labore pariatur, doloribus numquam aliquam neque, optio voluptates commodi. 
