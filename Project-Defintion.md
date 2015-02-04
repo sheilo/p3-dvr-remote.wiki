@@ -13,10 +13,11 @@ After a certain amount of use, easy to use with muscle memory.
 
 One button can do three things in different settings that are poorly designed.
 Easy to lose.
+Disability impedes on use of remote, either they cannot coordinate to use the small buttons or cannot see what the buttons do.
 
 ### 4. Describe the user(s) of, and also how they are **_using_** -- this project?
 
-Families, trying to record and navigate already well liked shows.
+Families, trying to record and navigate already well liked shows, trying to find new shows that they like.
 
 ### 5. What solutions may exist to improve the overall User Experience (UX)? Reference
-
+Youtube, Netflix
