@@ -17,7 +17,7 @@ Disability impedes on use of remote, either they cannot coordinate to use the sm
 
 ### 4. Describe the user(s) of, and also how they are **_using_** -- this project?
 
-Families, trying to record and navigate already well liked shows, trying to find new shows that they like.
+Families, trying to record and navigate already well liked shows, trying to find new shows that they like. Usually used at dinner time.
 
 ### 5. What solutions may exist to improve the overall User Experience (UX)? Reference
 Youtube, Netflix
